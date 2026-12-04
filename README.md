@@ -1,3 +1,7 @@
+# Papier for PineTime · Norulab preview
+
+Download the [experimental firmware and corresponding source](https://github.com/Norulab/InfiniTime/releases/tag/papier-v1.0.0). See the [installation notes, test results and build instructions](doc/papier/README.md). This is an independent Norulab edition of InfiniTime.
+
 <div align="center">
 
 ![Header Image](doc/logo/watchface_collage.png)
