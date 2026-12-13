@@ -1,3 +1,11 @@
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+
+This is Norulab's independent Papier preview for PineTime, built on [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime). Read the [Papier installation guide and firmware cautions](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime). The preview was checked in simulation; physical watch testing remains to be done.
+
+[Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+
+---
+
 # Papier for PineTime · Norulab preview
 
 Download the [experimental firmware and corresponding source](https://github.com/Norulab/InfiniTime/releases/tag/papier-v1.0.0). See the [installation notes, test results and build instructions](doc/papier/README.md). This is an independent Norulab edition of InfiniTime.
