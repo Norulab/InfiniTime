@@ -2,6 +2,10 @@
 
 This is Norulab's independent Papier preview for PineTime, built on [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime). Read the [Papier installation guide and firmware cautions](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime). The preview was checked in simulation; physical watch testing remains to be done.
 
+Installing Papier replaces the firmware on your PineTime. Choose the [transfer instructions for Android, Linux, Windows or iPhone](https://norulab.com/en/watch-faces/#papier-pinetime-installation) before downloading the update.
+
+On a round Wear OS watch, [preview the four palettes of the paid Papier edition](https://norulab.com/en/watch-faces/papier-wear-os/).
+
 [Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
 
 ---
